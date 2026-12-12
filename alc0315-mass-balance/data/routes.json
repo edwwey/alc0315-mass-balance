@@ -1,0 +1,601 @@
+{
+ "_derived": {
+  "acid_mmol_min": 1.2379740000000001,
+  "socl2_equiv": 1.1010324193233445,
+  "diol_equiv": 3.0291427768272996,
+  "y_activation_acylation": 0.9142857142857144,
+  "mono_mmol_min": 1.131861942857143,
+  "tempo_equiv": 0.07067999812597033,
+  "naocl_equiv": 2.3501099376885133,
+  "na2co3_equiv": 0.352516490653277,
+  "kbr_equiv": 0.35339999062985167,
+  "nahco3_equiv": 0.9895199737635845,
+  "naoh_equiv": 4.4427427393467065,
+  "y_amination_arm": 0.3125,
+  "step1_2MeTHF_L_per_mol_net": 1.293392987088382,
+  "step1_2MeTHF_L_per_mol_gross": 1.939459148576626,
+  "ox_2MeTHF": 0.14135999625194065,
+  "ox_water": 2.588654931363663,
+  "meoh_L_per_mol_amine": 4.907817993795243,
+  "nmp_L_per_mol_amine": 6.008916666666666,
+  "throughput_check_mmol_per_h": 7.115625,
+  "aldehyde_mmol_min_measured": 0.759,
+  "R1_patent": {
+   "diol": 3.024743499991025,
+   "dcc": 1.1423408710279257,
+   "dmap": 1.197844864293256,
+   "c_est": 0.16256224368737146,
+   "pcc": 0.9011763581256993,
+   "c_ox": 0.38608532875750723,
+   "y_ox": 0.8765888857267147,
+   "ald_eq": 2.623336779025666,
+   "stab": 2.377251970410001,
+   "acoh": 2.1298338341237377,
+   "c_am": 0.12901054520978236,
+   "y_arm": 0.1542064610406555
+  },
+  "R2_SI": {
+   "c_ox": 0.49488372706832534,
+   "tempo": 0.20007076266666665,
+   "y_ox": 0.9,
+   "nahco3": 1.3582763956671822,
+   "naocl": 1.6640866666666665,
+   "ald_eq": 2.2979975604954612,
+   "red": 3.0055449662952065,
+   "acoh": 0.24197079341013505,
+   "c_am": 0.27893035067512245,
+   "r6": 0.4865936070617351,
+   "n6": 0.0014631233203941474,
+   "hf": 1.9463744282469404,
+   "pyr": 0.5780275073970944,
+   "c_thf": 1.5034345901389103,
+   "y_desil": 0.8204058200703171,
+   "y_arm": 0.34743659793649717
+  }
+ },
+ "R1": {
+  "label": "Original reductive amination (batch)",
+  "source": "Acuitas patent WO2018081480, Examples 73 and 77 (amounts, volumes and masses read from the patent)",
+  "steps": [
+   {
+    "name": "Steglich esterification",
+    "limiting_reagent": "2-hexyldecanoic_acid",
+    "reagents": [
+     {
+      "name": "1,6-hexanediol",
+      "equiv": 3.025,
+      "status": "calculated from reported masses and volumes (WO2018081480, Example 73)"
+     },
+     {
+      "name": "DCC",
+      "equiv": 1.142,
+      "status": "calculated from reported masses and volumes (WO2018081480, Example 73)"
+     },
+     {
+      "name": "DMAP",
+      "equiv": 1.198,
+      "status": "calculated from reported masses and volumes (WO2018081480, Example 73)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.1626,
+      "status": "calculated from reported amounts (19.8 g acid in 475 mL; patent Example 73)"
+     }
+    ],
+    "yield_status": "reported (crude, quantitative: 30 g crude from 19.8 g acid)",
+    "produces": "monoester_3",
+    "yield": 1.0
+   },
+   {
+    "name": "PCC oxidation",
+    "limiting_reagent": "monoester_3",
+    "reagents": [
+     {
+      "name": "PCC",
+      "equiv": 0.901,
+      "status": "calculated from reported amounts (15 g PCC per 19.8 g acid; esterification taken as quantitative)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.3861,
+      "status": "calculated from reported amounts (200 mL; patent Example 73)"
+     }
+    ],
+    "yield_status": "calculated from reported masses (24 g aldehyde from 19.8 g acid over the two steps, isolated after chromatography; Wolf Scheme 1 lists 73-80 % for the oxidation)",
+    "produces": "aldehyde_4",
+    "yield": 0.8766
+   },
+   {
+    "name": "Double reductive amination",
+    "limiting_reagent": "4-aminobutanol",
+    "reagents": [
+     {
+      "name": "aldehyde_4",
+      "equiv": 2.623,
+      "status": "calculated from reported masses (2.4 g aldehyde, 0.23 g amine; patent Example 77)",
+      "theoretical_equiv": 2.0
+     },
+     {
+      "name": "STAB-H",
+      "equiv": 2.377,
+      "status": "calculated from reported masses (1.3 g)"
+     },
+     {
+      "name": "acetic_acid",
+      "equiv": 2.13,
+      "status": "calculated from reported masses (0.33 g)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.129,
+      "status": "calculated from reported amounts (2.58 mmol amine in 20 mL)"
+     }
+    ],
+    "yield_status": "calculated from the reported mass (0.4 g product from 2.4 g aldehyde; Wolf Scheme 1 lists 15 %), aldehyde (arm) basis; amine basis would be 20 %",
+    "yield_basis": "arm",
+    "arm_reagent": "aldehyde_4",
+    "produces": "ALC-0315",
+    "yield": 0.1542
+   }
+  ]
+ },
+ "R2": {
+  "label": "Improved reductive amination (batch)",
+  "source": "Saadati 2022, supporting information (amounts and volumes); esterification as patent Example 73",
+  "steps": [
+   {
+    "name": "Steglich esterification",
+    "limiting_reagent": "2-hexyldecanoic_acid",
+    "reagents": [
+     {
+      "name": "1,6-hexanediol",
+      "equiv": 3.025,
+      "status": "calculated from reported masses and volumes (WO2018081480, Example 73)"
+     },
+     {
+      "name": "DCC",
+      "equiv": 1.142,
+      "status": "calculated from reported masses and volumes (WO2018081480, Example 73)"
+     },
+     {
+      "name": "DMAP",
+      "equiv": 1.198,
+      "status": "calculated from reported masses and volumes (WO2018081480, Example 73)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.1626,
+      "status": "calculated from reported amounts (19.8 g acid in 475 mL; patent Example 73)"
+     }
+    ],
+    "yield_status": "reported (crude, quantitative: 30 g crude from 19.8 g acid)",
+    "produces": "monoester_3",
+    "yield": 1.0
+   },
+   {
+    "name": "TEMPO / bleach oxidation",
+    "limiting_reagent": "monoester_3",
+    "reagents": [
+     {
+      "name": "TEMPO",
+      "equiv": 0.2,
+      "status": "calculated from reported masses (263 mg per 3.0 g alcohol)"
+     },
+     {
+      "name": "NaOCl_bleach",
+      "equiv": 1.66,
+      "status": "assumed (20 mL commercial bleach reported; strength not reported, 0.7 M assumed)"
+     },
+     {
+      "name": "NaHCO3",
+      "equiv": 1.36,
+      "status": "assumed (10 mL saturated solution reported; solubility 9.6 g per 100 mL assumed)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.4949,
+      "status": "calculated from reported amounts (3.0 g alcohol in 17 mL)"
+     }
+    ],
+    "yield_status": "reported (2.7 g crude aldehyde, 90 %)",
+    "produces": "aldehyde_4",
+    "yield": 0.9
+   },
+   {
+    "name": "Reductive amination + desilylation",
+    "limiting_reagent": "silyl_protected_aminobutanol",
+    "reagents": [
+     {
+      "name": "aldehyde_4",
+      "equiv": 2.298,
+      "status": "calculated from reported masses (1.00 g aldehyde, 402 mg TBDPS amine)",
+      "theoretical_equiv": 2.0
+     },
+     {
+      "name": "sodium_tripropionyloxyborohydride",
+      "equiv": 3.006,
+      "status": "calculated from reported masses (937 mg)"
+     },
+     {
+      "name": "acetic_acid",
+      "equiv": 0.242,
+      "status": "assumed ('1 drop'; 17 uL per drop from the same SI)"
+     },
+     {
+      "name": "HF_pyridine_70wt",
+      "equiv": 1.946,
+      "status": "calculated (4 equiv HF per compound 6, 70 wt % complex, scaled to the amine by the 49 % amination yield)"
+     },
+     {
+      "name": "pyridine",
+      "equiv": 0.578,
+      "status": "calculated from reported volume (0.14 mL per 1.46 mmol compound 6, scaled to the amine)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.2789,
+      "status": "calculated from reported amounts (1.23 mmol amine; 1.5 + 2 + 0.9 mL)"
+     },
+     {
+      "solvent": "THF",
+      "mode": "concentration",
+      "concentration_M": 1.5034,
+      "status": "calculated from reported amounts (2 mL THF per 1.46 mmol compound 6, expressed per mol amine)"
+     }
+    ],
+    "yield_status": "calculated from the SI (49 % on the amine = 42 % on the aldehyde, times 82 % desilylation = 35 %, aldehyde basis; matches Wolf Scheme 1)",
+    "yield_basis": "arm",
+    "arm_reagent": "aldehyde_4",
+    "produces": "ALC-0315",
+    "yield": 0.3474
+   }
+  ]
+ },
+ "R3": {
+  "label": "Batch alkylation with 1,6-dibromohexane",
+  "source": "Boldyrev 2023 experimental section (amounts and volumes read from the open-access full text)",
+  "steps": [
+   {
+    "name": "Mono-alkylation of the acid with dibromohexane",
+    "limiting_reagent": "2-hexyldecanoic_acid",
+    "reagents": [
+     {
+      "name": "1,6-dibromohexane",
+      "equiv": 4.0,
+      "status": "reported (9.74 g, 39.9 mmol per 9.98 mmol acid)"
+     },
+     {
+      "name": "K2CO3",
+      "equiv": 1.486,
+      "status": "calculated from reported mass (2.05 g)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "DMF",
+      "mode": "concentration",
+      "concentration_M": 0.499,
+      "status": "calculated from reported amounts (9.98 mmol acid in 20 mL DMF)"
+     }
+    ],
+    "yield_status": "reported (3.58 g, 85 %, acid basis)",
+    "produces": "ester_bromide_7",
+    "yield": 0.85
+   },
+   {
+    "name": "Double N-alkylation",
+    "limiting_reagent": "4-aminobutanol",
+    "reagents": [
+     {
+      "name": "ester_bromide_7",
+      "equiv": 2.227,
+      "status": "calculated from reported amounts (7.15 mmol bromide, 3.21 mmol amine)",
+      "theoretical_equiv": 2.0
+     },
+     {
+      "name": "K2CO3",
+      "equiv": 2.254,
+      "status": "calculated from reported mass (1 g)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "DMF",
+      "mode": "concentration",
+      "concentration_M": 0.1605,
+      "status": "calculated from reported amounts (3.21 mmol amine in 20 mL DMF)"
+     }
+    ],
+    "yield_status": "calculated from reported isolated mass (1.54 g) on the bromide basis; the paper itself reports 62 % on the amine",
+    "yield_basis": "arm",
+    "arm_reagent": "ester_bromide_7",
+    "produces": "ALC-0315",
+    "yield": 0.5615
+   }
+  ]
+ },
+ "R4": {
+  "label": "Telescoped continuous flow (Wolf et al.)",
+  "source": "Wolf 2024, Experimental and Scheme 5",
+  "steps": [
+   {
+    "name": "Acid activation + acylation (flow)",
+    "limiting_reagent": "2-hexyldecanoic_acid",
+    "reagents": [
+     {
+      "name": "SOCl2",
+      "equiv": 1.101,
+      "status": "calculated from reported flow rates"
+     },
+     {
+      "name": "DMF",
+      "equiv": 0.05,
+      "status": "reported"
+     },
+     {
+      "name": "1,6-hexanediol",
+      "equiv": 3.029,
+      "status": "calculated from reported flow rates"
+     },
+     {
+      "name": "NaOH",
+      "equiv": 4.443,
+      "status": "calculated from reported flow rate (1 M, 5.5 mL/min quench)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "2-MeTHF",
+      "mode": "volume",
+      "L_per_mol": 1.293392987088382,
+      "status": "calculated from reported flow rates and concentrations",
+      "note": "net of solute volume; solute densities assumed"
+     },
+     {
+      "solvent": "water",
+      "mode": "volume",
+      "L_per_mol": 4.4427427393467065,
+      "status": "calculated from reported flow rates and concentrations",
+      "note": "aqueous NaOH quench; excluded from PMI unless include_water"
+     }
+    ],
+    "yield_status": "calculated (0.64 over three steps / 0.70 oxidation)",
+    "produces": "monoester_3",
+    "yield": 0.9143
+   },
+   {
+    "name": "Anelli oxidation (flow, biphasic)",
+    "limiting_reagent": "monoester_3",
+    "reagents": [
+     {
+      "name": "TEMPO",
+      "equiv": 0.0707,
+      "status": "calculated from reported flow rates"
+     },
+     {
+      "name": "NaOCl_pentahydrate",
+      "equiv": 2.35,
+      "status": "calculated from reported flow rates",
+      "ae_mw": 74.44
+     },
+     {
+      "name": "Na2CO3",
+      "equiv": 0.353,
+      "status": "calculated from reported flow rates"
+     },
+     {
+      "name": "KBr",
+      "equiv": 0.353,
+      "status": "calculated from reported flow rates"
+     },
+     {
+      "name": "NaHCO3",
+      "equiv": 0.99,
+      "status": "calculated from reported flow rates"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "2-MeTHF",
+      "mode": "volume",
+      "L_per_mol": 0.14135999625194065,
+      "status": "calculated from reported flow rates and concentrations",
+      "note": "TEMPO solution; carried organic phase already counted in step 1"
+     },
+     {
+      "solvent": "water",
+      "mode": "volume",
+      "L_per_mol": 2.588654931363663,
+      "status": "calculated from reported flow rates and concentrations",
+      "note": "aqueous reaction streams; excluded from PMI unless include_water"
+     }
+    ],
+    "yield_status": "reported",
+    "produces": "aldehyde_4",
+    "yield": 0.7
+   },
+   {
+    "name": "Reductive amination (flow)",
+    "limiting_reagent": "4-aminobutanol",
+    "reagents": [
+     {
+      "name": "aldehyde_4",
+      "equiv": 3.0,
+      "status": "reported",
+      "theoretical_equiv": 2.0
+     },
+     {
+      "name": "TMATAB-H",
+      "equiv": 3.0,
+      "status": "reported"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "MeOH",
+      "mode": "volume",
+      "L_per_mol": 4.907817993795243,
+      "status": "calculated from reported flow rates and concentrations",
+      "note": "amine stream 0.2 M"
+     },
+     {
+      "solvent": "NMP",
+      "mode": "volume",
+      "L_per_mol": 6.008916666666666,
+      "status": "calculated from reported flow rates and concentrations",
+      "note": "reductant stream 0.45 M, net of solute volume"
+     }
+    ],
+    "yield_status": "calculated (0.20 overall / 0.64; aldehyde basis; matches the reported 31 % on aldehyde)",
+    "yield_basis": "arm",
+    "arm_reagent": "aldehyde_4",
+    "produces": "ALC-0315",
+    "yield": 0.3125
+   }
+  ]
+ },
+ "R5": {
+  "label": "Bisulfite-adduct route (Atwood et al.)",
+  "source": "Atwood 2024, open-access main text; ESI not available for this version",
+  "steps": [
+   {
+    "name": "EDC/DMAP esterification",
+    "limiting_reagent": "2-hexyldecanoic_acid",
+    "reagents": [
+     {
+      "name": "1,6-hexanediol",
+      "equiv": 1.0,
+      "status": "reported"
+     },
+     {
+      "name": "EDC_HCl",
+      "equiv": 1.7,
+      "status": "reported"
+     },
+     {
+      "name": "DMAP",
+      "equiv": 1.2,
+      "status": "reported"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.3,
+      "status": "assumed"
+     }
+    ],
+    "yield_status": "reported (94 %)",
+    "produces": "monoester_3",
+    "yield": 0.94
+   },
+   {
+    "name": "PIDA/TEMPO oxidation and bisulfite adduct formation",
+    "limiting_reagent": "monoester_3",
+    "reagents": [
+     {
+      "name": "PIDA",
+      "equiv": 1.1,
+      "status": "reported"
+     },
+     {
+      "name": "TEMPO",
+      "equiv": 0.1,
+      "status": "reported"
+     },
+     {
+      "name": "Na2S2O5",
+      "equiv": 0.6,
+      "status": "reported (Atwood Scheme 1, footnote n: 0.6 equiv)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "heptane",
+      "mode": "concentration",
+      "concentration_M": 0.3,
+      "fraction": 0.9090909090909091,
+      "status": "assumed",
+      "note": "10:1 heptane:CH2Cl2, concentration not given"
+     },
+     {
+      "solvent": "CH2Cl2",
+      "mode": "concentration",
+      "concentration_M": 0.3,
+      "fraction": 0.09090909090909091,
+      "status": "assumed"
+     },
+     {
+      "solvent": "n-PrOAc",
+      "mode": "volume",
+      "L_per_mol": 7.091399999999999,
+      "status": "assumed",
+      "note": "10 V + 10 V recharge taken per g aldehyde"
+     },
+     {
+      "solvent": "DMC",
+      "mode": "volume",
+      "L_per_mol": 2.889369,
+      "status": "assumed",
+      "note": "5 V trituration + 2 V wash taken per g adduct"
+     }
+    ],
+    "yield_status": "reported (90 % from alcohol-ester 9, adduct isolated by filtration)",
+    "produces": "bisulfite_adduct_4",
+    "yield": 0.9
+   },
+   {
+    "name": "Reductive amination from the adduct",
+    "limiting_reagent": "4-aminobutanol",
+    "reagents": [
+     {
+      "name": "bisulfite_adduct_4",
+      "equiv": 2.3,
+      "status": "reported",
+      "theoretical_equiv": 2.0
+     },
+     {
+      "name": "Et3N",
+      "equiv": 2.4,
+      "status": "reported"
+     },
+     {
+      "name": "STAB-H",
+      "equiv": 4.3,
+      "status": "reported (NaBH(OAc)3)"
+     }
+    ],
+    "solvents": [
+     {
+      "solvent": "2-MeTHF",
+      "mode": "volume",
+      "L_per_mol": 10.54849,
+      "status": "calculated from reported 10 V (taken as mL per g adduct)"
+     }
+    ],
+    "yield_status": "reported (64 %); basis not stated, amine taken as limiting",
+    "produces": "ALC-0315",
+    "yield": 0.64
+   }
+  ]
+ }
+}

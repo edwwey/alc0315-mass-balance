@@ -1,0 +1,258 @@
+{
+ "_note": "All molecular weights (g/mol) calculated from molecular formula (status: calculated). Solvent densities are standard physical constants (status: reported/textbook). ALC-0315 MW cross-checked against PubChem CID 122666778 (C48H95NO5). v3: protected-amine MW corrected to TBDPS; HF-pyridine accounted as the complex (70 wt% HF); pyridine added.",
+ "molecular_weights": {
+  "2-hexyldecanoic_acid": {
+   "formula": "C16H32O2",
+   "mw": 256.42,
+   "status": "calculated"
+  },
+  "1,6-hexanediol": {
+   "formula": "C6H14O2",
+   "mw": 118.17,
+   "status": "calculated"
+  },
+  "DCC": {
+   "formula": "C13H22N2",
+   "mw": 206.33,
+   "status": "calculated"
+  },
+  "DMAP": {
+   "formula": "C7H10N2",
+   "mw": 122.17,
+   "status": "calculated"
+  },
+  "monoester_3": {
+   "formula": "C22H44O3",
+   "mw": 356.59,
+   "status": "calculated"
+  },
+  "PCC": {
+   "formula": "C5H6ClCrNO3",
+   "mw": 215.56,
+   "status": "calculated"
+  },
+  "aldehyde_4": {
+   "formula": "C22H42O3",
+   "mw": 354.57,
+   "status": "calculated"
+  },
+  "4-aminobutanol": {
+   "formula": "C4H11NO",
+   "mw": 89.14,
+   "status": "calculated"
+  },
+  "STAB-H": {
+   "formula": "C6H10BNaO6",
+   "mw": 211.94,
+   "status": "calculated"
+  },
+  "acetic_acid": {
+   "formula": "C2H4O2",
+   "mw": 60.05,
+   "status": "calculated"
+  },
+  "ALC-0315": {
+   "formula": "C48H95NO5",
+   "mw": 766.44,
+   "status": "reported (PubChem CID 122666778)"
+  },
+  "TEMPO": {
+   "formula": "C9H18NO",
+   "mw": 156.25,
+   "status": "calculated"
+  },
+  "NaOCl_bleach": {
+   "formula": "NaOCl",
+   "mw": 74.44,
+   "status": "calculated"
+  },
+  "NaHCO3": {
+   "formula": "NaHCO3",
+   "mw": 84.01,
+   "status": "calculated"
+  },
+  "silyl_protected_aminobutanol": {
+   "formula": "C20H29NOSi (4-aminobutanol TBDPS ether)",
+   "mw": 327.55,
+   "status": "calculated; TBDPS group per Saadati SI (earlier versions assumed TBS)"
+  },
+  "sodium_tripropionyloxyborohydride": {
+   "formula": "C9H16BNaO6",
+   "mw": 254.02,
+   "status": "calculated"
+  },
+  "1,6-dibromohexane": {
+   "formula": "C6H12Br2",
+   "mw": 243.97,
+   "status": "calculated"
+  },
+  "K2CO3": {
+   "formula": "K2CO3",
+   "mw": 138.21,
+   "status": "calculated"
+  },
+  "ester_bromide_7": {
+   "formula": "C22H43BrO2",
+   "mw": 419.48,
+   "status": "calculated"
+  },
+  "SOCl2": {
+   "formula": "SOCl2",
+   "mw": 118.97,
+   "status": "calculated"
+  },
+  "acid_chloride_6": {
+   "formula": "C16H31ClO",
+   "mw": 274.87,
+   "status": "calculated"
+  },
+  "KBr": {
+   "formula": "KBr",
+   "mw": 119.0,
+   "status": "calculated"
+  },
+  "DMF": {
+   "formula": "C3H7NO",
+   "mw": 73.09,
+   "status": "calculated"
+  },
+  "Na2CO3": {
+   "formula": "Na2CO3",
+   "mw": 105.99,
+   "status": "calculated"
+  },
+  "NaOCl_pentahydrate": {
+   "formula": "NaOCl.5H2O",
+   "mw": 164.52,
+   "status": "calculated"
+  },
+  "TMATAB-H": {
+   "formula": "C10H22BNO6",
+   "mw": 263.1,
+   "status": "calculated"
+  },
+  "NaOH": {
+   "formula": "NaOH",
+   "mw": 40.0,
+   "status": "calculated"
+  },
+  "EDC_HCl": {
+   "formula": "C8H18ClN3",
+   "mw": 191.7,
+   "status": "calculated"
+  },
+  "PIDA": {
+   "formula": "C10H11IO4",
+   "mw": 322.1,
+   "status": "calculated"
+  },
+  "Na2S2O5": {
+   "formula": "Na2S2O5",
+   "mw": 190.1,
+   "status": "calculated"
+  },
+  "Et3N": {
+   "formula": "C6H15N",
+   "mw": 101.19,
+   "status": "calculated"
+  },
+  "bisulfite_adduct_4": {
+   "formula": "C22H43NaO6S (aldehyde 4 + NaHSO3)",
+   "mw": 458.63,
+   "status": "calculated"
+  },
+  "HF_pyridine_70wt": {
+   "formula": "HF-pyridine complex, 70 wt% HF",
+   "mw": 28.58,
+   "status": "calculated: 20.006 g per mol HF / 0.70 (Saadati SI: 70% w/w); mass of complex per mol HF"
+  },
+  "pyridine": {
+   "formula": "C5H5N",
+   "mw": 79.1,
+   "status": "calculated"
+  }
+ },
+ "solvent_density_g_per_mL": {
+  "CH2Cl2": {
+   "density": 1.325,
+   "status": "reported (standard reference value)"
+  },
+  "DMF": {
+   "density": 0.944,
+   "status": "reported (standard reference value)"
+  },
+  "toluene": {
+   "density": 0.867,
+   "status": "reported (standard reference value)"
+  },
+  "THF": {
+   "density": 0.889,
+   "status": "reported (standard reference value)"
+  },
+  "2-MeTHF": {
+   "density": 0.854,
+   "status": "reported (standard reference value)"
+  },
+  "MeOH": {
+   "density": 0.792,
+   "status": "reported (standard reference value)"
+  },
+  "NMP": {
+   "density": 1.028,
+   "status": "reported (standard reference value)"
+  },
+  "water": {
+   "density": 0.997,
+   "status": "reported (standard reference value)"
+  },
+  "EtOAc": {
+   "density": 0.902,
+   "status": "reported (standard reference value)"
+  },
+  "heptane": {
+   "density": 0.684,
+   "status": "reported (standard reference value)"
+  },
+  "DMC": {
+   "density": 1.069,
+   "status": "reported (standard reference value)"
+  },
+  "n-PrOAc": {
+   "density": 0.887,
+   "status": "reported (standard reference value)"
+  },
+  "hexane": {
+   "density": 0.659,
+   "status": "reported (standard reference value)"
+  },
+  "Et2O": {
+   "density": 0.713,
+   "status": "reported (standard reference value)"
+  },
+  "tBuOMe": {
+   "density": 0.74,
+   "status": "reported (standard reference value)"
+  }
+ },
+ "standardized_concentration_M": 0.3,
+ "standardized_concentration_note": "Applied to all steps where reaction concentration was not reported in the literature, per Level 2 methodology. Preserved actual reported values (e.g., R4 esterification, 0.45 M) where available.",
+ "solute_density_g_per_mL": {
+  "2-hexyldecanoic_acid": {
+   "density": 0.89,
+   "status": "assumed"
+  },
+  "1,6-hexanediol": {
+   "density": 1.0,
+   "status": "assumed"
+  },
+  "4-aminobutanol": {
+   "density": 0.967,
+   "status": "reported (standard reference value)"
+  },
+  "TMATAB-H": {
+   "density": 1.2,
+   "status": "assumed"
+  }
+ },
+ "SOCl2_density_g_per_mL": 1.638
+}
